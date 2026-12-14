@@ -40,8 +40,8 @@
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
     "date-fns": "^2.30.0",
-    "eslint": "8.48.0",
-    "eslint-config-next": "^14.0.1",
+    "eslint": "10.17.0",
+    "eslint-config-next": "^16.5.1",
     "lucide-react": "^0.291.0",
     "next": "^14.0.1",
     "next-auth": "^4.24.4",
@@ -64,7 +64,7 @@
   },
   "devDependencies": {
     "@types/uuid": "^9.0.7",
-    "@typescript-eslint/eslint-plugin": "^6.11.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
     "prettier": "3.0.3"
   }
 }
